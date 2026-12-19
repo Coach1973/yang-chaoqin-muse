@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<!-- 判定：A 個人品牌網頁（主角楊朝欽本人，沒有報名場次） -->
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>楊朝欽｜立野汽車服務中心・安南在地修護</title>
+<meta name="description" content="楊朝欽，臺南安南區立野汽車服務中心店長。歐日系與小型車維修，引擎、電機、輪胎、底盤、鈑金烤漆、代客驗車、保養維修與精品改裝，安和路四段在地深耕。">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@400;500;700;900&family=Noto+Serif+TC:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#1B2430;--muted:#55606E;--paper:#FFFDF8;--cream:#F4F1EA;--dark:#121A24;--dark2:#0C121A;--navy:#1D2E42;--amber:#E8A020;--amber2:#C97F0A;--silver:#C9D2DC;--line:#E2DCD0;--red:#C33B2A}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Noto Sans TC",sans-serif;color:var(--ink);background:var(--cream);font-size:22px;line-height:1.75;word-break:keep-all;line-break:strict;overflow-wrap:break-word;overflow-x:clip}
+h1,h2,h3,h4,p{text-wrap:pretty}
+img{max-width:100%;display:block}
+a{color:var(--navy);text-decoration:none}
+.nw{white-space:nowrap}
+.wrap{max-width:1160px;margin:0 auto;padding:0 24px}
+section{padding:84px 0;scroll-margin-top:96px;position:relative}
+.sec-tag{display:inline-block;background:#F7E8C8;color:#7A5200;font-weight:700;font-size:20px;padding:6px 20px;border-radius:999px;letter-spacing:.18em;margin-bottom:18px}
+h2{font-size:44px;font-weight:900;line-height:1.3;color:var(--dark);margin-bottom:16px}
+.lead{color:var(--muted);max-width:900px;margin-bottom:40px}
+.topbar{position:sticky;top:0;z-index:60;background:#121A24;border-bottom:4px solid var(--amber)}
+.topbar-in{max-width:1160px;margin:0 auto;padding:14px 24px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+.topbar-in>*{min-width:0}
+.logo{font-size:26px;font-weight:900;color:#fff;letter-spacing:.06em;cursor:pointer;white-space:nowrap}
+.logo small{font-size:20px;color:var(--amber);font-weight:700;margin-left:10px;letter-spacing:.14em}
+.topnav{margin-left:auto;display:flex;gap:24px;flex-wrap:wrap}
+.topnav>*{min-width:0}
+.topnav a{font-size:20px;font-weight:700;color:#E8EDF2;padding:4px 2px;border-bottom:3px solid transparent}
+.topnav a:hover{color:var(--amber);border-bottom-color:var(--amber)}
+.hero{padding:64px 0 72px;background:linear-gradient(155deg,#162233 0%,#1D2E42 52%,#2A2118 100%);color:#fff;overflow:hidden}
+.hero-grid{position:relative;display:grid;grid-template-columns:minmax(0,1.02fr) minmax(0,.98fr);gap:48px;align-items:center}
+.hero-grid>*{min-width:0}
+.hero h1{font-size:76px;font-weight:900;line-height:1.15;color:#fff;letter-spacing:.04em}
+.hero .role{font-size:28px;font-weight:700;color:var(--amber);margin:14px 0 6px}
+.hero .slogan{font-family:"Noto Serif TC",serif;font-size:30px;font-weight:700;color:#fff;margin:22px 0 8px;line-height:1.6}
+.hero .sub{color:#C9D2DC;margin-bottom:32px}
+.btn{display:inline-block;background:var(--amber);color:#1B2430;font-weight:900;font-size:21px;padding:14px 32px;border-radius:999px;margin-right:14px;margin-bottom:12px;transition:transform .25s,background .25s}
+.btn:hover{background:#F2B53A;transform:translateY(-3px)}
+.btn.ghost{background:transparent;color:#fff;border:2px solid var(--silver)}
+.btn.ghost:hover{background:rgba(255,255,255,.12)}
+.hero-photo{position:relative}
+.hero-photo img{border-radius:28px;box-shadow:0 24px 60px rgba(0,0,0,.45);width:100%;aspect-ratio:4/3.6;object-fit:cover}
+.hero-badge{position:absolute;left:18px;bottom:52px;background:#fff;border-radius:18px;box-shadow:0 14px 34px rgba(0,0,0,.3);padding:14px 22px;font-size:20px;font-weight:700;color:var(--dark)}
+.hero-badge span{color:var(--amber2)}
+.figcap{font-size:20px;color:var(--muted);margin-top:12px;text-align:center}
+.hero .figcap{color:#C9D2DC}
+.numbers{background:var(--dark2);color:#fff;padding:56px 0}
+.num-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:28px;text-align:center}
+.num-grid>*{min-width:0}
+.num{font-size:56px;font-weight:900;color:#fff;line-height:1.1;font-variant-numeric:tabular-nums}
+.num em{font-style:normal;color:var(--amber);font-size:28px;font-weight:700}
+.num-label{font-size:20px;color:#C9D2DC;margin-top:8px}
+.marquee{background:#F7E8C8;overflow:hidden;padding:14px 0;border-bottom:1px solid var(--line)}
+.marquee-track{display:flex;gap:56px;width:max-content;animation:mq 28s linear infinite;white-space:nowrap}
+.marquee-track span{font-size:21px;font-weight:700;color:#5A3E00}
+@keyframes mq{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.story-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:48px;align-items:start}
+.story-grid>*{min-width:0}
+.story-grid img{border-radius:24px;box-shadow:0 18px 44px rgba(18,26,36,.18);width:100%;aspect-ratio:16/11;object-fit:cover}
+.story p{margin-bottom:20px}
+.story strong{color:var(--amber2)}
+.quote{font-family:"Noto Serif TC",serif;font-size:27px;font-weight:700;color:var(--dark);border-left:6px solid var(--amber);padding:6px 0 6px 24px;margin:28px 0;line-height:1.65}
+.fact-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:8px}
+.fact-grid>*{min-width:0}
+.fact{background:#fff;border:1px solid var(--line);border-radius:18px;padding:22px 24px}
+.fact h3{font-size:24px;color:var(--dark);margin-bottom:8px}
+.fact p{font-size:21px;color:var(--muted)}
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:26px}
+.cards>*{min-width:0}
+.card{background:var(--paper);border:1px solid var(--line);border-radius:22px;padding:30px 28px;transition:transform .25s,box-shadow .25s}
+.card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(18,26,36,.16)}
+.card .ic{font-size:40px;line-height:1;margin-bottom:14px}
+.card h3{font-size:26px;color:var(--dark);margin-bottom:10px}
+.card p{font-size:21px;color:var(--muted)}
+.wide-img{border-radius:24px;box-shadow:0 18px 44px rgba(18,26,36,.18);width:100%;aspect-ratio:21/9;object-fit:cover;margin-bottom:44px}
+.dark{background:var(--dark);color:#fff}
+.dark h2{color:#fff}
+.dark .lead{color:#C9D2DC}
+.dark .sec-tag{background:rgba(255,255,255,.14);color:#fff}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:28px}
+.duo>*{min-width:0}
+.duo-card{background:#fff;border-radius:24px;overflow:hidden;border:1px solid var(--line);transition:transform .25s,box-shadow .25s;color:var(--ink)}
+.duo-card:hover{transform:translateY(-6px);box-shadow:0 18px 40px rgba(0,0,0,.28)}
+.duo-card img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.duo-body{padding:26px 28px 30px;background:#fff}
+.duo-body h3{font-size:27px;color:var(--dark);margin-bottom:8px}
+.duo-body p{color:var(--muted);font-size:21px}
+.timeline{list-style:none;position:relative;margin-left:14px;border-left:4px solid #E8D9B0;padding-left:36px;display:grid;gap:34px}
+.timeline>*{min-width:0}
+.timeline li{position:relative}
+.timeline li::before{content:"";position:absolute;left:-49px;top:10px;width:22px;height:22px;border-radius:50%;background:var(--amber);border:4px solid var(--cream)}
+.timeline .when{font-weight:900;color:var(--amber2);font-size:21px}
+.timeline h3{font-size:26px;color:var(--dark);margin:4px 0 6px}
+.timeline p{color:var(--muted);font-size:21px;max-width:860px}
+.gallery{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px}
+.gallery>*{min-width:0}
+.gallery figure{background:#fff;border:1px solid var(--line);border-radius:20px;overflow:hidden}
+.gallery img{width:100%;aspect-ratio:16/11;object-fit:cover}
+.gallery figcaption{font-size:20px;color:var(--muted);padding:14px 18px}
+.contact-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:48px;align-items:start}
+.contact-grid>*{min-width:0}
+.contact-grid img{border-radius:24px;box-shadow:0 18px 44px rgba(18,26,36,.18);width:100%;aspect-ratio:16/11;object-fit:cover}
+.c-row{display:flex;gap:16px;padding:16px 0;border-bottom:1px dashed var(--line);font-size:21px}
+.c-row>*{min-width:0}
+.c-row b{color:var(--amber2);white-space:nowrap;min-width:118px}
+.c-row a{font-weight:700}
+.scope{display:flex;flex-wrap:wrap;gap:12px;margin:26px 0 6px}
+.scope>*{min-width:0}
+.scope span{background:#F7E8C8;color:#5A3E00;font-weight:700;font-size:20px;padding:8px 20px;border-radius:999px}
+footer{background:var(--dark2);color:#C9D2DC;padding:52px 0 44px;font-size:20px}
+footer .wrap{display:grid;gap:10px}
+footer a{color:var(--amber);font-weight:700}
+.dotnav{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:55;display:flex;flex-direction:column;gap:14px}
+.dotnav a{width:12px;height:12px;border-radius:50%;background:rgba(18,26,36,.28);display:block;transition:all .3s}
+.dotnav a.on{height:30px;border-radius:8px;background:var(--amber)}
+.topbtn{position:fixed;right:24px;bottom:24px;z-index:55;background:var(--dark);color:#fff;border:none;font-size:20px;font-weight:700;padding:12px 20px;border-radius:999px;cursor:pointer;opacity:0;pointer-events:none;transition:opacity .3s}
+.topbtn.show{opacity:1;pointer-events:auto}
+.rise{opacity:1}
+html.js .rise{opacity:1;transform:none;transition:opacity .7s ease,transform .7s ease}
+html.js .rise.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){html.js .rise{opacity:1;transform:none;transition:none}.marquee-track{animation:none}}
+@media (max-width:900px){
+  section{padding:60px 0}
+  h2{font-size:34px}
+  .hero h1{font-size:52px}
+  .hero .slogan{font-size:25px}
+  .hero-grid,.story-grid,.duo,.contact-grid{grid-template-columns:minmax(0,1fr)}
+  .cards{grid-template-columns:minmax(0,1fr)}
+  .fact-grid{grid-template-columns:minmax(0,1fr)}
+  .num-grid{grid-template-columns:minmax(0,1fr)}
+  .gallery{grid-template-columns:minmax(0,1fr)}
+  .dotnav{display:none}
+  .topnav{display:none}
+  .hero-badge{left:12px;bottom:12px}
+}
+</style>
+</head>
+<body>
+<header class="topbar"><div class="topbar-in">
+<a class="logo" href="#top">立野汽車<small>楊朝欽</small></a>
+<nav class="topnav">
+<a href="#about">店長資歷</a><a href="#expertise">專長服務</a><a href="#flow">服務現場</a><a href="#story">在地足跡</a><a href="#charity">公益商務</a><a href="#contact">聯絡我們</a>
+</nav></div></header>
+
+<main id="top">
+<section class="hero" data-nav="開場" style="padding-top:64px">
+<div class="wrap hero-grid">
+<div>
+<h1>楊朝欽</h1>
+<p class="role">立野汽車服務中心 店長</p>
+<p class="slogan">安南在地修護，歐日系與小型車交給立野。</p>
+<p class="sub">汽修專業三十多年，長期深耕臺南安南區，也曾任台南市古都獅子會會長。從引擎、電機到輪胎底盤、鈑金烤漆，一台車進廠，大小事在同一個地方處理好。</p>
+<a class="btn" href="tel:063565609">打電話 <span class="nw">06-3565609</span></a>
+<a class="btn ghost" href="#contact">看地址與服務</a>
+</div>
+<figure class="hero-photo">
+<img data-slot="IMG-001" src="images/IMG-001.webp" alt="立野汽車服務中心廠景情境：舉升機上的轎車與維修技師" width="1000" height="562">
+<div class="hero-badge">安和路四段 <span>在地深耕</span></div>
+<figcaption class="figcap">立野汽車廠景情境圖</figcaption>
+</figure>
+</div>
+</section>
+
+<div class="numbers"><div class="wrap num-grid">
+<div><div class="num"><span>2002</span><em> 年</em></div><div class="num-label">立野汽車興業有限公司設立</div></div>
+<div><div class="num"><span>30</span><em>+ 年</em></div><div class="num-label">汽車修護專業年資</div></div>
+<div><div class="num"><span>9</span><em> 大項</em></div><div class="num-label">引擎到精品改裝一站服務</div></div>
+<div><div class="num"><span>300</span><em> 萬元</em></div><div class="num-label">公司登記資本額</div></div>
+</div></div>
+
+<div class="marquee" data-no-nw><div class="marquee-track" id="mq">
+<span>引擎維修</span><span>電機檢測</span><span>輪胎底盤</span><span>鈑金烤漆</span><span>代客驗車</span><span>保養維修</span><span>精品改裝</span><span>歐日系與小型車</span>
+</div></div>
+
+<section id="about" data-nav="店長資歷"><div class="wrap">
+<span class="sec-tag">店長資歷</span>
+<h2 class="rise">在安和路，把車修好也把信任修好</h2>
+<p class="lead">楊朝欽是立野汽車服務中心的店長與代表人物。服務據點在臺南市安南區安和路四段，法人立野汽車興業有限公司<span class="nw">（統編 80220076）</span><span class="nw">2002 年</span>設立，登記地址在安順里安和路四段<span class="nw">25 巷 2 號</span>，與服務中心同在安和路一帶。</p>
+<div class="story-grid">
+<div class="story">
+<p>立野以<strong>歐日系與小型車</strong>為主，涵蓋引擎、電機、輪胎、底盤、鈑金、烤漆、代客驗車、保養維修與精品改裝。對車主來說，進廠不必東奔西跑：檢查、報價、維修到交車，在同一個廠裡完成。</p>
+<p class="quote">車子交進來，先查清楚、講明白，再動手修。</p>
+<p>除了修護本業，楊朝欽也長期參與商務與公益社群：<span class="nw">2020 年</span>加入台南市古都獅子會、<span class="nw">2023-2024 年</span>擔任會長，名列 <strong>BNI 會員名錄</strong>，也曾以立野汽車店長身分投入在地行善供餐，讓修車廠的專業之外，也有一份照顧社區的心。</p>
+</div>
+<figure><img data-slot="IMG-009" src="images/IMG-009.webp" alt="汽車服務接待情境：服務人員與車主說明維修項目" width="1000" height="562" loading="lazy">
+<figcaption class="figcap">接待說明情境圖：先講清楚，再維修</figcaption></figure>
+</div>
+<div class="fact-grid" style="margin-top:40px">
+<div class="fact"><h3>服務據點</h3><p>立野汽車服務中心，臺南市安南區安和路四段<span class="nw">31 號之 1</span>，電話 <a href="tel:063565609"><span class="nw">06-3565609</span></a>。</p></div>
+<div class="fact"><h3>公司登記</h3><p>立野汽車興業有限公司<span class="nw">（統編 80220076）</span>，<span class="nw">2002 年 7 月 29 日</span>設立，資本額 <span class="nw">3,000,000 元</span>，核准設立。</p></div>
+<div class="fact"><h3>主修車系</h3><p>歐系、日系與小型車為主，從日常保養到引擎電機疑難檢測都在服務範圍內。</p></div>
+<div class="fact"><h3>公益身分</h3><p>台南市古都獅子會<span class="nw">2023-2024 年</span>會長；BNI 商務社群與臺南在地行善團體，都是長期參與的圈子。</p></div>
+</div>
+</div></section>
+
+<section id="expertise" data-nav="專長服務" style="background:var(--paper)"><div class="wrap">
+<span class="sec-tag">專長服務</span>
+<h2 class="rise">九大項服務，一個廠處理</h2>
+<p class="lead">從引擎室到烤漆房，立野把車主最常需要的項目收在一起。下面六張卡，是進廠最常遇到的事。</p>
+<img class="wide-img rise" data-slot="IMG-002" src="images/IMG-002.webp" alt="引擎維修情境：技師檢修引擎室" width="1000" height="562" loading="lazy">
+<div class="cards">
+<div class="card rise"><div class="ic">🔧</div><h3>引擎維修</h3><p>異音、無力、漏油與引擎周邊檢修，先找原因再談修理，不亂換零件。</p></div>
+<div class="card rise"><div class="ic">⚡</div><h3>電機檢測</h3><p>電瓶、啟動、充電與車輛電系診斷，配合檢測設備查故障碼。</p></div>
+<div class="card rise"><div class="ic">🛞</div><h3>輪胎與底盤</h3><p>輪胎更換、底盤異音、避震與煞車檢查，行車安全先顧好。</p></div>
+<div class="card rise"><div class="ic">🎨</div><h3>鈑金與烤漆</h3><p>碰撞修復、鈑金整形與烤漆，讓車身回到平整光亮。</p></div>
+<div class="card rise"><div class="ic">✅</div><h3>代客驗車與保養</h3><p>定期保養、換油檢查與代客驗車，時間交給立野安排。</p></div>
+<div class="card rise"><div class="ic">✨</div><h3>精品改裝</h3><p>輪圈、避震與車用精品，讓愛車更合自己的用車習慣。</p></div>
+</div>
+<div class="scope"><span>歐系車</span><span>日系車</span><span>小型車</span><span>引擎</span><span>電機</span><span>輪胎</span><span>底盤</span><span>鈑金</span><span>烤漆</span><span>驗車</span><span>保養</span><span>改裝</span></div>
+</div></section>
+
+<section id="flow" data-nav="服務現場" class="dark"><div class="wrap">
+<span class="sec-tag">服務現場</span>
+<h2 class="rise">進廠之後，每一步看得見</h2>
+<p class="lead">檢查、說明、維修、交車。照片裡的每一個現場，都是立野每天在做的事。</p>
+<div class="duo">
+<article class="duo-card rise"><img data-slot="IMG-003" src="images/IMG-003.webp" alt="電機診斷情境：診斷設備連接車輛" width="1000" height="562" loading="lazy"><div class="duo-body"><h3>先診斷，再報價</h3><p>電機與故障碼先用設備查清楚，問題在哪、要花多少，講明白才施工。</p></div></article>
+<article class="duo-card rise"><img data-slot="IMG-004" src="images/IMG-004.webp" alt="輪胎底盤情境：輪胎更換與底盤檢查" width="1000" height="562" loading="lazy"><div class="duo-body"><h3>輪胎底盤顧安全</h3><p>輪胎磨耗、底盤鬆動與煞車狀況，關係到每天上路的安全，優先處理。</p></div></article>
+<article class="duo-card rise"><img data-slot="IMG-005" src="images/IMG-005.webp" alt="鈑金烤漆情境：烤漆房內車身噴漆" width="1000" height="562" loading="lazy"><div class="duo-body"><h3>鈑烤回到原樣</h3><p>鈑金整形與烤漆在廠內完成，色差與平整度逐項檢查後才交車。</p></div></article>
+<article class="duo-card rise"><img data-slot="IMG-006" src="images/IMG-006.webp" alt="保養換油情境：舉升機下保養作業" width="1000" height="562" loading="lazy"><div class="duo-body"><h3>保養不拖延</h3><p>換油、濾芯與全車檢查一次到位，代客驗車也一併安排，省下車主時間。</p></div></article>
+</div>
+</div></section>
+
+<section id="story" data-nav="在地足跡"><div class="wrap">
+<span class="sec-tag">在地足跡</span>
+<h2 class="rise">從<span class="nw">2002 年</span>到今天，守著安南這一帶</h2>
+<p class="lead">立野的故事不花俏，就是一家在地修車廠，一年一年把口碑做起來。</p>
+<ul class="timeline">
+<li class="rise"><span class="when"><span class="nw">2002 年</span></span><h3>立野汽車興業有限公司設立</h3><p><span class="nw">2002 年 7 月 29 日</span>設立，資本額 <span class="nw">300 萬元</span>，登記在安南區安順里安和路四段<span class="nw">25 巷 2 號</span>，從此在安和路一帶扎根。</p></li>
+<li class="rise"><span class="when">深耕安南</span><h3>服務中心在安和路四段</h3><p>服務據點設在安和路四段<span class="nw">31 號之 1</span>，主修歐日系與小型車，引擎、電機、輪胎、底盤、鈑烤、驗車、保養與精品改裝一站完成。</p></li>
+<li class="rise"><span class="when"><span class="nw">2020 年</span></span><h3>投入行善供餐</h3><p>以立野汽車店長身分加入社團法人臺南市朝日行善會蔬菜平台贊助顧問，協助供餐物資，把在地商家的力量用在社區需要的地方。</p></li>
+<li class="rise"><span class="when"><span class="nw">2023-2024 年</span></span><h3>古都獅子會會長</h3><p><span class="nw">2020 年</span>加入台南市古都獅子會，<span class="nw">2023-2024 年</span>擔任會長，帶領獅友辦捐血、募資捐贈消防娃娃扭蛋機，並募集 <span class="nw">20 萬元</span>清寒獎助學金捐贈國立臺南護專學生。</p></li>
+<li class="rise"><span class="when"><span class="nw">2025 年</span></span><h3>贊助愛心園遊會</h3><p>立野汽車列名「快樂成長，學習到老」愛心園遊會贊助單位，在仁德陪伴社區大小朋友。</p></li>
+<li class="rise"><span class="when">商務社群</span><h3>BNI 會員名錄</h3><p>名列 BNI 會員名錄，長期與在地商家交流引薦，修車之外也經營信任網絡。</p></li>
+<li class="rise"><span class="when">媒體紀錄</span><h3>專訪與車主推薦</h3><p>早年石油情報曾專訪立野汽車的修護項目，地方社團也看得到車主對其專業與耐心的推薦。</p></li>
+</ul>
+</div></section>
+
+<section id="charity" data-nav="公益商務" style="background:var(--paper)"><div class="wrap">
+<span class="sec-tag">公益與商務</span>
+<h2 class="rise">修車之外，也照顧社區</h2>
+<p class="lead"><span class="nw">2020 年</span>，楊朝欽以立野汽車店長身分加入臺南市朝日行善會蔬菜平台贊助顧問，協助供餐物資。商家做久了，社區有需要就出一份力。擔任古都獅子會會長期間，他帶獅友捐血、捐消防娃娃扭蛋機、送清寒獎助學金到臺南護專，公益足跡都有公開報導。</p>
+<div class="duo">
+<article class="duo-card rise"><img data-slot="IMG-010" src="images/IMG-010.webp" alt="公益供餐物資情境：志工搬運蔬菜箱" width="1000" height="562" loading="lazy"><div class="duo-body"><h3>朝日行善會蔬菜平台</h3><p>贊助顧問協助供餐物資，讓蔬菜平台的供餐能穩定送到需要的人手上。</p></div></article>
+<article class="duo-card rise"><img data-slot="IMG-008" src="images/IMG-008.webp" alt="精品改裝情境：改裝輪圈與避震展示" width="1000" height="562" loading="lazy"><div class="duo-body"><h3>商務社群與專業</h3><p>BNI 名錄裡的立野汽車，靠的是專業與耐心累積的引薦，車主推薦也是這樣來的。</p></div></article>
+</div>
+</div></section>
+
+<section id="gallery" data-nav="現場照片"><div class="wrap">
+<span class="sec-tag">現場一覽</span>
+<h2 class="rise">廠裡的日常</h2>
+<p class="lead">舉升機、工具牆、烤漆房與接待區，修車廠的每個角落都有它的工作。</p>
+<div class="gallery">
+<figure class="rise"><img data-slot="IMG-007" src="images/IMG-007.webp" alt="交車檢查情境：技師繞車檢查" width="1000" height="562" loading="lazy"><figcaption>交車前逐項檢查</figcaption></figure>
+<figure class="rise"><img data-slot="IMG-002" src="images/IMG-002.webp" alt="引擎維修情境" width="1000" height="562" loading="lazy"><figcaption>引擎室檢修</figcaption></figure>
+<figure class="rise"><img data-slot="IMG-005" src="images/IMG-005.webp" alt="鈑金烤漆情境" width="1000" height="562" loading="lazy"><figcaption>鈑金烤漆作業</figcaption></figure>
+</div>
+</div></section>
+
+<section id="contact" data-nav="聯絡我們" style="background:var(--paper)"><div class="wrap">
+<span class="sec-tag">聯絡我們</span>
+<h2 class="rise">車子有問題，先打這支電話</h2>
+<p class="lead">保養、維修、驗車或改裝，先來電說明車況，立野幫你安排進廠時間。</p>
+<div class="contact-grid">
+<div>
+<div class="c-row"><b>店長</b><span>楊朝欽（立野汽車服務中心）</span></div>
+<div class="c-row"><b>地址</b><span>臺南市安南區安和路四段<span class="nw">31 號之 1</span></span></div>
+<div class="c-row"><b>電話</b><span><a href="tel:063565609"><span class="nw">06-3565609</span></a></span></div>
+<div class="c-row"><b>服務項目</b><span>引擎、電機、輪胎、底盤、鈑金、烤漆、代客驗車、保養維修、精品改裝</span></div>
+<div class="c-row"><b>主修車系</b><span>歐系、日系與小型車</span></div>
+<div style="margin-top:28px"><a class="btn" href="tel:063565609">立即來電</a><a class="btn ghost" style="color:var(--dark);border-color:var(--dark)" href="https://www.google.com/maps/search/?api=1&query=%E7%AB%8B%E9%87%8E%E6%B1%BD%E8%BB%8A%E6%9C%8D%E5%8B%99%E4%B8%AD%E5%BF%83+%E5%AE%89%E5%92%8C%E8%B7%AF%E5%9B%9B%E6%AE%B531%E8%99%9F%E4%B9%8B1" target="_blank" rel="noopener">地圖導航</a></div>
+</div>
+<figure><img data-slot="IMG-001" src="images/IMG-001.webp" alt="立野汽車服務中心廠景情境" width="1000" height="562" loading="lazy">
+<figcaption class="figcap">立野汽車服務中心・安南區安和路四段</figcaption></figure>
+</div>
+</div></section>
+</main>
+
+<footer><div class="wrap">
+<div>本網頁由 Muse AI 製作</div>
+<div><a href="https://www.bymyway.com/">出品人 大樹教練</a></div>
+<div><a href="https://event.bymyway.com/curated/rongtree/">友善連結 榮樹下</a></div>
+<div><a href="https://event.bymyway.com/curated/skyteam/">顧問師天團・人才軍火庫</a></div>
+</div></footer>
+
+<nav class="dotnav" id="dotnav" aria-label="段落導覽"></nav>
+<button class="topbtn" id="topbtn" type="button">回到頂端</button>
+<script>
+document.documentElement.classList.add('js');if(location.hash){document.documentElement.style.scrollBehavior='auto';}
+// marquee duplicate
+(function(){var t=document.getElementById('mq');if(t){t.innerHTML+=t.innerHTML;}})();
+// reveal + revealInView (anchor trap fix)
+var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target);}});},{threshold:0,rootMargin:'0px 0px -8% 0px'});
+document.querySelectorAll('.rise').forEach(function(el){io.observe(el);});
+function revealInView(){document.querySelectorAll('.rise:not(.in)').forEach(function(el){var r=el.getBoundingClientRect();if(r.top<window.innerHeight&&r.bottom>0){el.classList.add('in');}});}
+revealInView();
+window.addEventListener('load',function(){setTimeout(revealInView,400);});
+window.addEventListener('hashchange',function(){setTimeout(revealInView,650);setTimeout(revealInView,1300);});
+// dot nav
+(function(){var secs=[].slice.call(document.querySelectorAll('section[data-nav]'));var nav=document.getElementById('dotnav');secs.forEach(function(s,i){var a=document.createElement('a');a.href='#'+(s.id||'top');a.title=s.getAttribute('data-nav');a.setAttribute('aria-label',s.getAttribute('data-nav'));nav.appendChild(a);});
+function onScroll(){var idx=0;secs.forEach(function(s,i){if(s.getBoundingClientRect().top<window.innerHeight*.35)idx=i;});[].slice.call(nav.children).forEach(function(a,i){a.classList.toggle('on',i===idx);});
+document.getElementById('topbtn').classList.toggle('show',window.scrollY>500);}
+window.addEventListener('scroll',onScroll,{passive:true});onScroll();})();
+document.getElementById('topbtn').addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'});});
+</script>
+</body>
+</html>
